@@ -1,0 +1,9 @@
+name: Theatre
+description: Classic and dramatic — a deep oxblood and gilt palette, a Playfair Didone and a centred masthead. For theatres, playhouses and producing houses.
+accent_color: "#c9a24b"
+preview_image: null
+
+content:
+  - { key: hero_image, label: "Hero / background image", type: image,    scope: setting }
+  - { key: tagline,    label: "Strapline",                type: text,     scope: setting, required: true }
+  - { key: home_intro, label: "Welcome blurb",            type: richtext, scope: snippet,  required: false }
